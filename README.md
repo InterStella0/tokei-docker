@@ -24,6 +24,12 @@ With Compose:
 docker compose up -d
 ```
 
+OR
+
+```sh
+HOST_PORT=YOUR_PORT docker compose up -d
+```
+
 The service listens on **port 8000** (`http://localhost:8000`).
 
 ## Smoke test
