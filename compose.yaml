@@ -1,0 +1,8 @@
+services:
+  tokei:
+    image: ghcr.io/xampprocky/tokei_rs:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - RUST_LOG=info
+    restart: unless-stopped
